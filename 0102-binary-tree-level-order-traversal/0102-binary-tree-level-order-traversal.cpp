@@ -14,28 +14,28 @@ public:
     vector<vector<int>> levelOrder(TreeNode* root) {
         vector<vector<int>>ans;
         if(root==nullptr)
-           return ans;
+        return ans;
         queue<TreeNode*>q;
         q.push(root);
-        TreeNode* temp;
         while(!q.empty()){
-            int levelSize=q.size();
-            vector<int>curr;
-            for(int i=0;i<levelSize;i++){
-               TreeNode* temp= q.front();     
-               q.pop();
-               curr.push_back(temp->val);
-              if(temp->left!=nullptr)
-                 q.push(temp->left);
-              if(temp->right!=nullptr)
-                 q.push(temp->right);
-            
+            int size=q.size();
+            vector<int>ans2;
+            for(int i=0; i<size; i++){
+                TreeNode* curr=q.front();
+                q.pop();
+                ans2.push_back(curr->val);
+                if(curr->left!=nullptr){
+                    q.push(curr->left);
+                }
+                if(curr->right!=nullptr){
+                    q.push(curr->right);
+                }
 
             }
-            ans.push_back(curr);
+           
+            ans.push_back(ans2);
         }
-         return ans;
-
+        return ans;
+        
     }
-   
 };
