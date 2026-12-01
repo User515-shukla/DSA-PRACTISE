@@ -15,7 +15,7 @@ public:
         int ans=0;
         queue<TreeNode*>q;
         q.push(root);
-        while(q.size()>0){
+        while(!q.empty()){
             int size=q.size();
             ans=0;
             for(int i=0;i<size;i++){
