@@ -18,28 +18,28 @@ public:
            return ans;
         queue<TreeNode*>q;
         q.push(root);
-        bool leftToright=true;
-        vector<int>temp;
+        int levelno=0;
         while(!q.empty()){
-            int Size=q.size();
-            vector<int>row(Size);
-            for(int i=0;i<Size;i++){
-               TreeNode* temp= q.front();     
-               q.pop();
-               int index = (leftToright) ? i : (Size - 1 - i);
-                row[index] = temp->val;
-              
-              if(temp->left!=nullptr)
-                 q.push(temp->left);
-              if(temp->right!=nullptr)
-                 q.push(temp->right);
-            
-
-            }
-            ans.push_back(row);
-            leftToright = !leftToright;
+           int size=q.size();
+           vector<int>level;
+           for(int i=0;i<size;i++){
+             TreeNode*curr=q.front();
+             q.pop();
+             level.push_back(curr->val);
+             if(curr->left!=nullptr){
+                q.push(curr->left);
+             }
+             if(curr->right!=nullptr){
+                q.push(curr->right);
+             }
+           }
+           if(levelno%2==1){
+            reverse(level.begin(),level.end());
+           }
+           ans.push_back(level);
+           levelno++;
         }
-         return ans;
+        return ans;
 
     }
 };
