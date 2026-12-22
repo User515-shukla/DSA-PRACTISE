@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2784-check-if-array-is-good](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/2784-check-if-array-is-good) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/2956-find-common-elements-between-two-arrays) |
+| [3046-split-the-array](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3046-split-the-array) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3285-find-indices-of-stable-mountains](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3285-find-indices-of-stable-mountains) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2540-minimum-common-value](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/2540-minimum-common-value) |
 | [2784-check-if-array-is-good](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/2784-check-if-array-is-good) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/2956-find-common-elements-between-two-arrays) |
+| [3046-split-the-array](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3046-split-the-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3146-permutation-difference-between-two-strings](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3146-permutation-difference-between-two-strings) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -593,6 +595,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0451-sort-characters-by-frequency) |
 | [2029-stone-game-ix](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/2029-stone-game-ix) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [3046-split-the-array](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3046-split-the-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
