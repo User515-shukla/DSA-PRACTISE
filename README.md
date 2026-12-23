@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0485-max-consecutive-ones](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0540-single-element-in-a-sorted-array) |
 | [0561-array-partition](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0628-maximum-product-of-three-numbers) |
