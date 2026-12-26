@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3477-fruits-into-baskets-ii](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3477-fruits-into-baskets-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3842-toggle-light-bulbs](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3146-permutation-difference-between-two-strings](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3146-permutation-difference-between-two-strings) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3842-toggle-light-bulbs](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2784-check-if-array-is-good](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/2784-check-if-array-is-good) |
+| [3842-toggle-light-bulbs](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3842-toggle-light-bulbs) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 ## Two Pointers
 |  |
@@ -398,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/2390-removing-stars-from-a-string) |
 | [3477-fruits-into-baskets-ii](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3477-fruits-into-baskets-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
