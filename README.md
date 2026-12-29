@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0283-move-zeroes) |
@@ -569,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/0238-product-of-array-except-self) |
 | [1140-stone-game-ii](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/1140-stone-game-ii) |
 | [1480-running-sum-of-1d-array](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/1480-running-sum-of-1d-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/User515-shukla/DSA-PRACTISE/tree/master/3364-minimum-positive-sum-subarray) |
